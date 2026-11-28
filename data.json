@@ -1152,6 +1152,11 @@
  "news": [
   {
    "date": "28 Nov 2026",
+   "title": "Major signs for Audi",
+   "text": "Major has signed for Audi for Season 2."
+  },
+  {
+   "date": "28 Nov 2026",
    "title": "D4LUCKI signs for Audi",
    "text": "D4LUCKI has signed for Audi for Season 2."
   },
@@ -1204,11 +1209,6 @@
    "date": "28 Nov 2026",
    "title": "T1 Bahrain GP Qualifying: FerrariAsian takes pole",
    "text": "FerrariAsian took pole for the Season 1 Gulf Air Bahrain Grand Prix with a 1:28.136 in the Red Bull. Silky (Ferrari) was second, +0.149 back, and MAjoRPurGe (Mercedes) third, +0.169 back. rebel (Audi) and Gianfranco (McLaren) completed the top five."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "Abu Dhabi GP Qualifying: Daniel takes pole",
-   "text": "Daniel took pole for the Season 1 Abu Dhabi Grand Prix with a 1:23.533 in the Red Bull. Jakub was second, 0.091s behind, and Ultimate third, 0.320s back."
   }
  ],
  "updated": "2026-11-28"

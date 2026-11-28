@@ -228,64 +228,69 @@
    "constructors": [
     [
      "Red Bull Racing Honda RBPT",
-     145
+     183
     ],
     [
      "Alpine Renault",
-     93
+     121
     ],
     [
      "Ferrari",
-     78
+     118
+    ],
+    [
+     "Mercedes",
+     91
     ],
     [
      "RB Honda RBPT",
-     72
+     74
+    ],
+    [
+     "Audi",
+     74
     ],
     [
      "McLaren Mercedes",
      65
     ],
     [
-     "Mercedes",
-     65
-    ],
-    [
      "Cadillac",
-     52
-    ],
-    [
-     "Audi",
-     41
+     64
     ],
     [
      "Aston Martin Aramco Mercedes",
-     24
+     28
     ],
     [
      "Williams Mercedes",
-     8
+     20
     ],
     [
      "Haas Ferrari",
-     0
+     6
     ]
    ],
    "drivers": [
+    [
+     "Daniel",
+     "Red Bull Racing Honda RBPT",
+     103
+    ],
+    [
+     "Charlie",
+     "Ferrari",
+     93
+    ],
     [
      "Hugh",
      "Cadillac",
      85
     ],
     [
-     "Daniel",
-     "Red Bull Racing Honda RBPT",
-     83
-    ],
-    [
-     "Charlie",
-     "Ferrari",
-     68
+     "Clyde",
+     "Alpine Renault",
+     73
     ],
     [
      "Divabomb",
@@ -293,14 +298,24 @@
      62
     ],
     [
-     "Clyde",
-     "Alpine Renault",
+     "Ryan",
+     "Mercedes",
+     61
+    ],
+    [
+     "Jakub",
+     "Red Bull Racing Honda RBPT",
      53
     ],
     [
-     "Ryan",
-     "Mercedes",
-     46
+     "James",
+     "Audi",
+     53
+    ],
+    [
+     "Jimbo",
+     "Ferrari",
+     50
     ],
     [
      "MRchicken",
@@ -308,14 +323,14 @@
      38
     ],
     [
-     "Jakub",
-     "Red Bull Racing Honda RBPT",
-     35
+     "Shannon",
+     "Alpine Renault",
+     32
     ],
     [
-     "Jimbo",
-     "Ferrari",
-     35
+     "Mojo",
+     "Mercedes",
+     29
     ],
     [
      "Roi",
@@ -323,19 +338,9 @@
      25
     ],
     [
-     "Shannon",
-     "Alpine Renault",
-     24
-    ],
-    [
-     "James",
-     "Audi",
+     "Fozzy",
+     "Aston Martin Aramco Mercedes",
      20
-    ],
-    [
-     "Mojo",
-     "Mercedes",
-     19
     ],
     [
      "Zyfar",
@@ -348,6 +353,11 @@
      15
     ],
     [
+     "Cameron",
+     "Reserve",
+     12
+    ],
+    [
      "RonTheDon2010",
      "Reserve",
      9
@@ -358,19 +368,9 @@
      8
     ],
     [
-     "Fozzy",
-     "Aston Martin Aramco Mercedes",
-     8
-    ],
-    [
      "Ukrainian",
      "Reserve",
      8
-    ],
-    [
-     "Smoothplayer",
-     "Reserve",
-     7
     ]
    ],
    "races": [

@@ -7,79 +7,79 @@
    "constructors": [
     [
      "Ferrari",
-     154
+     231
     ],
     [
      "Mercedes",
-     153
+     211
     ],
     [
      "Cadillac",
-     124
+     157
+    ],
+    [
+     "Red Bull Racing Honda RBPT",
+     110
+    ],
+    [
+     "McLaren Mercedes",
+     90
     ],
     [
      "Aston Martin Aramco Mercedes",
-     67
+     73
     ],
     [
      "Williams Mercedes",
      61
     ],
     [
-     "Red Bull Racing Honda RBPT",
-     47
+     "Alpine Renault",
+     51
     ],
     [
      "Audi",
-     39
-    ],
-    [
-     "McLaren Mercedes",
-     37
-    ],
-    [
-     "Haas Ferrari",
-     36
-    ],
-    [
-     "Alpine Renault",
-     28
+     43
     ],
     [
      "RB Honda RBPT",
-     28
+     42
+    ],
+    [
+     "Haas Ferrari",
+     37
     ]
    ],
    "drivers": [
     [
      "Silky",
      "Ferrari",
-     109
+     149
     ],
     [
-     "AJM",
-     "Cadillac",
-     80
-    ],
-    [
-     "MAjoRPurGe",
-     "Mercedes",
-     73
+     "FerrariAsian",
+     "Red Bull Racing Honda RBPT",
+     106
     ],
     [
      "d4luckii",
      "Mercedes",
-     66
+     102
+    ],
+    [
+     "AJM",
+     "Cadillac",
+     102
+    ],
+    [
+     "MAjoRPurGe",
+     "Mercedes",
+     95
     ],
     [
      "Speedhawk",
      "Williams Mercedes",
      61
-    ],
-    [
-     "FerrariAsian",
-     "Red Bull Racing Honda RBPT",
-     53
     ],
     [
      "Turbo",
@@ -92,14 +92,34 @@
      39
     ],
     [
-     "Dash",
-     "Haas Ferrari",
-     28
+     "Harry",
+     "Reserve",
+     37
     ],
     [
      "JusDes",
      "Alpine Renault",
-     26
+     37
+    ],
+    [
+     "Trybe",
+     "Reserve",
+     34
+    ],
+    [
+     "Hugh",
+     "Reserve",
+     32
+    ],
+    [
+     "Koko",
+     "Reserve",
+     29
+    ],
+    [
+     "Dash",
+     "Haas Ferrari",
+     28
     ],
     [
      "Bayley",
@@ -107,9 +127,9 @@
      25
     ],
     [
-     "Hugh",
+     "Gianfranco",
      "Reserve",
-     23
+     25
     ],
     [
      "Banty",
@@ -117,39 +137,19 @@
      21
     ],
     [
-     "Trybe",
-     "Reserve",
+     "divabomb",
+     "Red Bull Racing Honda RBPT",
      20
-    ],
-    [
-     "c7gio",
-     "Ferrari",
-     14
-    ],
-    [
-     "Daniel",
-     "Reserve",
-     12
     ],
     [
      "rebel",
      "Reserve",
-     12
-    ],
-    [
-     "Miles",
-     "Reserve",
-     11
+     16
     ],
     [
      "Mrchicken",
      "Reserve",
-     10
-    ],
-    [
-     "divabomb",
-     "Red Bull Racing Honda RBPT",
-     10
+     16
     ]
    ],
    "races": [

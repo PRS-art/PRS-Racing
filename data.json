@@ -411,69 +411,89 @@
   "f1": {
    "name": "F1 25",
    "when": "Sundays · 5:00 PM UK",
-   "current": 3,
+   "current": 4,
    "constructors": [
     [
-     "Ferrari",
-     27
+     "Racing Bulls",
+     80
     ],
     [
-     "Racing Bulls",
-     26
+     "Ferrari",
+     75
+    ],
+    [
+     "Alpine",
+     52
     ],
     [
      "Mercedes",
      25
     ],
     [
-     "Williams",
-     14
-    ],
-    [
      "Aston Martin",
-     6
+     22
     ],
     [
-     "Alpine",
-     3
+     "Williams",
+     11
+    ],
+    [
+     "Red Bull Racing",
+     10
+    ],
+    [
+     "Kick Sauber",
+     8
     ],
     [
      "McLaren",
      0
     ],
     [
-     "Haas",
-     0
-    ],
-    [
-     "Kick Sauber",
-     0
-    ],
-    [
-     "Red Bull Racing",
+     "Haas F1 Team",
      0
     ]
    ],
    "drivers": [
+    [
+     "Asian",
+     "Racing Bulls",
+     68
+    ],
+    [
+     "Major",
+     "Ferrari",
+     48
+    ],
+    [
+     "d4luckii",
+     "Ferrari",
+     27
+    ],
+    [
+     "Hugh",
+     "Alpine",
+     26
+    ],
     [
      "Kultx",
      "Mercedes",
      25
     ],
     [
-     "Asian",
-     "Racing Bulls",
-     18
+     "Dobbie",
+     "Aston Martin",
+     20
     ],
     [
-     "Major",
-     "Ferrari",
-     15
-    ],
-    [
-     "d4luckii",
-     "Ferrari",
+     "Daniel",
+     "Alpine",
      12
+    ],
+    [
+     "AJM",
+     "Red Bull Racing",
+     10
     ],
     [
      "fazesharts",
@@ -481,33 +501,48 @@
      10
     ],
     [
-     "EJT",
-     "Racing Bulls",
+     "Paul",
+     "Alpine",
+     10
+    ],
+    [
+     "ghost face",
+     "Others",
      8
     ],
     [
-     "king car",
-     "Aston Martin",
+     "EJT",
+     "Racing Bulls",
      6
     ],
     [
-     "Fozzy",
-     "Williams",
-     4
+     "Jakub",
+     "Racing Bulls",
+     6
     ],
     [
      "Mr McChicken",
      "Alpine",
+     4
+    ],
+    [
+     "Riley",
+     "Others",
+     4
+    ],
+    [
+     "king car",
+     "Aston Martin",
      2
     ],
     [
-     "Hugh",
-     "Alpine",
+     "Fozzy",
+     "Williams",
      1
     ],
     [
-     "Dobbie",
-     "Aston Martin",
+     "fathom",
+     "McLaren",
      0
     ],
     [
@@ -516,18 +551,23 @@
      0
     ],
     [
-     "AJM",
-     "Red Bull Racing",
+     "Ashley",
+     "Haas F1 Team",
      0
     ],
     [
-     "Silky",
+     "Clyde",
      "Red Bull Racing",
      0
     ],
     [
      "jimbomacca",
      "Mercedes",
+     0
+    ],
+    [
+     "Silky",
+     "Red Bull Racing",
      0
     ]
    ],

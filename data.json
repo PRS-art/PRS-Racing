@@ -1193,6 +1193,11 @@
  "news": [
   {
    "date": "1 Dec 2026",
+   "title": "Wet Race Stop Rule",
+   "text": "If it rains for the whole race, the 2-stop requirement does not apply. If it rains for only part of the race and then dries, the 2-stop requirement stays."
+  },
+  {
+   "date": "1 Dec 2026",
    "title": "Season 1 Gran Premio de Mexico 2026 Results",
    "text": "Daniel won the Mexican GP, ahead of Ryan in second and Zyfar in third. Ryan took fastest lap (1:18.026) and Driver of the Day. Divabomb, Clyde and Fozzy completed the top six, while Mates and Cal did not finish."
   },
@@ -1245,11 +1250,6 @@
    "date": "28 Nov 2026",
    "title": "Ferrari are Constructors&#x27; Champions",
    "text": "Ferrari, driven by Silky and Harry, have won the Constructors&#x27; Championship with 231 points, 4 wins and 7 podiums."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "Silky is the Tier 1 Drivers&#x27; Champion",
-   "text": "Silky has been crowned PRS World Champion in Tier 1, finishing the season with 149 points, 3 wins and 5 podiums. He drove for Ferrari."
   }
  ],
  "updated": "2026-12-01"

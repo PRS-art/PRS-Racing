@@ -1152,6 +1152,11 @@
  "news": [
   {
    "date": "1 Dec 2026",
+   "title": "PRS website down for maintenance",
+   "text": "If you&#x27;re seeing a 404 or 300 error on the PRS website, it&#x27;s down for maintenance. It is expected to be back up before the new season starts."
+  },
+  {
+   "date": "1 Dec 2026",
    "title": "Tier 2 Season 2 Official Lineup",
    "text": "The official Tier 2 Season 2 lineup is out. McLaren: PRE_MCLAREN_220 and TBC; Ferrari: JIMBO and CHARLIE; Red Bull: FINN and ULTIMATE_SPKD; Mercedes: RYAN and MOJO; Alpine: CLYDE and SHANNON; Haas: KETCHUPKID and TBC; Williams: KUNAL and JAMES; Audi: JAKUB and SMOGGY. Aston Martin, Racing Bulls and Cadillac are still TBC."
   },
@@ -1204,11 +1209,6 @@
    "date": "28 Nov 2026",
    "title": "T1 Sao Paulo GP Qualifying: FerrariAsian takes pole",
    "text": "FerrariAsian took pole for the Season 1 Lenovo Grande Prêmio de Sao Paulo 2024 with a 1:08.376 in the Red Bull. AJM was second in the Cadillac (+0.241) and MAjoRPurGe third in the Mercedes (+0.249). Jakub, Silky and d4luckii completed the top six."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "T1 Bahrain GP Results",
-   "text": "Gianfranco (McLaren) won the Season 1 Gulf Air Bahrain Grand Prix, ahead of FerrariAsian (Red Bull) in 2nd and Silky (Ferrari) in 3rd. Jakub (Williams) set the fastest lap with a 1:30.367, and Gianfranco was named Driver of the Day."
   }
  ],
  "updated": "2026-12-01"

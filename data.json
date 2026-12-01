@@ -1194,6 +1194,11 @@
  "news": [
   {
    "date": "1 Dec 2026",
+   "title": "Jake joins Red Bull T1",
+   "text": "Red Bull has announced that Jake is joining its Tier 1 team."
+  },
+  {
+   "date": "1 Dec 2026",
    "title": "Wet Race Stop Rule",
    "text": "If it rains for the whole race, the 2-stop requirement does not apply. If it rains for only part of the race and then dries, the 2-stop requirement stays."
   },
@@ -1246,11 +1251,6 @@
    "date": "28 Nov 2026",
    "title": "Daniel crowned Tier 2 Drivers&#x27; Champion",
    "text": "Daniel has been crowned Drivers&#x27; Champion and PRS World Champion in Tier 2. He finished the season with 103 points, 2 wins and 3 podiums."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "Ferrari are Constructors&#x27; Champions",
-   "text": "Ferrari, driven by Silky and Harry, have won the Constructors&#x27; Championship with 231 points, 4 wins and 7 podiums."
   }
  ],
  "updated": "2026-12-01"

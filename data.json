@@ -1198,6 +1198,11 @@
  "occ_label": "Points after 9 &amp; 7 · PRS 2026",
  "news": [
   {
+   "date": "2 Dec 2026",
+   "title": "Tier 2 Season 2 Official Lineup",
+   "text": "McLaren: PRS_McLaren_220 and Fozzy. Ferrari: Jimbo and Charlie. Red Bull: Finn and Ultimate_SPKD. Mercedes: Mojo and Ryan. Aston Martin: Dobbie and Riley. Alpine: Shannon and Clyde. Haas: TBC and KetchupKid. Racing Bulls: TBC and TBC. Williams: James and Kunal. Audi: Jakub and Smoggy. Cadillac: Amelie and Lions."
+  },
+  {
    "date": "1 Dec 2026",
    "title": "Jakub signs for Audi",
    "text": "Jakub (#47) has signed for Audi for Season 2 in Tier 2."
@@ -1251,12 +1256,7 @@
    "date": "28 Nov 2026",
    "title": "Red Bull are Constructors&#x27; Champions",
    "text": "Red Bull have won the Constructors&#x27; Championship in Tier 2. Daniel and Divabomb took the title with 183 points, 5 wins and 7 podiums."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "Daniel crowned Tier 2 Drivers&#x27; Champion",
-   "text": "Daniel has been crowned Drivers&#x27; Champion and PRS World Champion in Tier 2. He finished the season with 103 points, 2 wins and 3 podiums."
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

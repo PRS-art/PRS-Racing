@@ -1206,6 +1206,11 @@
  "news": [
   {
    "date": "4 Dec 2026",
+   "title": "Roll of Honour: Season 1 World Drivers&#x27; Champions",
+   "text": "The Roll of Honour has been updated for Season 1. The image lists Silky Sizeland for Season 1 and Daniel for Tier 2."
+  },
+  {
+   "date": "4 Dec 2026",
    "title": "PRS Season 2 Regulation Changes Announced",
    "text": "Next season a fastest lap point and a pole position point will each be awarded, and the mandatory two pit-stop requirement is abolished. Selected Sprint weekends become Wildcard Events with reversed qualifying grids, with details to follow before those races. The changes take effect from the opening round of next season and do not apply to the current season."
   },
@@ -1258,11 +1263,6 @@
    "date": "1 Dec 2026",
    "title": "Tier 2 Season 2 Official Lineup",
    "text": "The official Tier 2 Season 2 lineup is out. McLaren: PRE_MCLAREN_220 and TBC; Ferrari: JIMBO and CHARLIE; Red Bull: FINN and ULTIMATE_SPKD; Mercedes: RYAN and MOJO; Alpine: CLYDE and SHANNON; Haas: KETCHUPKID and TBC; Williams: KUNAL and JAMES; Audi: JAKUB and SMOGGY. Aston Martin, Racing Bulls and Cadillac are still TBC."
-  },
-  {
-   "date": "28 Nov 2026",
-   "title": "Major signs for Audi",
-   "text": "Major has signed for Audi for Season 2."
   }
  ],
  "updated": "2026-12-04"

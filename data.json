@@ -1206,6 +1206,11 @@
  "occ_label": "Points after 9 &amp; 7 · PRS 2026",
  "news": [
   {
+   "date": "6 Dec 2026",
+   "title": "Tier 2 Season 2 Pre-Season Testing",
+   "text": "Tier 2 PRS Pre Season Testing for Season 2 takes place at Silverstone, UK today at 17:00. Further events in the series are scheduled for Sat Dec 12th, Sat Dec 19th and Sat Dec 26th, all at 17:00."
+  },
+  {
    "date": "5 Dec 2026",
    "title": "Clipz joins Aston Martin for Season 2",
    "text": "Clipz (#10, previously Audi TP) will race for Aston Martin F1 Team in Season 2, as announced by Dobbieboy123."
@@ -1259,12 +1264,7 @@
    "date": "1 Dec 2026",
    "title": "Driver of the Day: D4LUCKII – Round 4 Barcelona",
    "text": "D4LUCKII (Audi, #4) has been named Driver of the Day for Round 4 at Barcelona Catalunya."
-  },
-  {
-   "date": "1 Dec 2026",
-   "title": "PRS website down for maintenance",
-   "text": "If you&#x27;re seeing a 404 or 300 error on the PRS website, it&#x27;s down for maintenance. It is expected to be back up before the new season starts."
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

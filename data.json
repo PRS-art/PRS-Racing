@@ -1211,6 +1211,11 @@
  "occ_label": "Points after 9 &amp; 7 · PRS 2026",
  "news": [
   {
+   "date": "11 Dec 2026",
+   "title": "Season 2 Sign-Ups Reminder",
+   "text": "Pre-season takes place this Saturday at Silverstone, with Round 1 of Season 2 the following week. Drivers who haven&#x27;t signed up yet are encouraged to do so across T1, T2 and F1 25. Some changes are being introduced in Season 2, so all drivers should read the FIA report posted in the announcements."
+  },
+  {
    "date": "7 Dec 2026",
    "title": "Season ending early: Spa skipped, Austin is the finale",
    "text": "The season is ending early. Spa will be skipped, and the last race will be at Austin next week."
@@ -1264,12 +1269,7 @@
    "date": "1 Dec 2026",
    "title": "Wet Race Stop Rule",
    "text": "If it rains for the whole race, the 2-stop requirement does not apply. If it rains for only part of the race and then dries, the 2-stop requirement stays."
-  },
-  {
-   "date": "1 Dec 2026",
-   "title": "Season 1 Gran Premio de Mexico 2026 Results",
-   "text": "Daniel won the Mexican GP, ahead of Ryan in second and Zyfar in third. Ryan took fastest lap (1:18.026) and Driver of the Day. Divabomb, Clyde and Fozzy completed the top six, while Mates and Cal did not finish."
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-11"
 }

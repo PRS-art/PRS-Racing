@@ -1212,6 +1212,11 @@
  "news": [
   {
    "date": "11 Dec 2026",
+   "title": "Limlim joins Cadillac for Season 2",
+   "text": "Cadillac team principal Miles has announced that Limlim (#16) is joining Cadillac in Tier 1 for Season 2."
+  },
+  {
+   "date": "11 Dec 2026",
    "title": "Season 2 Sign-Ups Reminder",
    "text": "Pre-season takes place this Saturday at Silverstone, with Round 1 of Season 2 the following week. Drivers who haven&#x27;t signed up yet are encouraged to do so across T1, T2 and F1 25. Some changes are being introduced in Season 2, so all drivers should read the FIA report posted in the announcements."
   },
@@ -1264,11 +1269,6 @@
    "date": "1 Dec 2026",
    "title": "Jake joins Red Bull T1",
    "text": "Red Bull has announced that Jake is joining its Tier 1 team."
-  },
-  {
-   "date": "1 Dec 2026",
-   "title": "Wet Race Stop Rule",
-   "text": "If it rains for the whole race, the 2-stop requirement does not apply. If it rains for only part of the race and then dries, the 2-stop requirement stays."
   }
  ],
  "updated": "2026-12-11"

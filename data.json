@@ -1212,6 +1212,11 @@
  "news": [
   {
    "date": "13 Dec 2026",
+   "title": "British Grand Prix Results",
+   "text": "amfootie63 (Alpine) won the British Grand Prix from 8th on the grid, ahead of Jakubm18_F1 (Audi) in 2nd and Finnpeter (Red Bull) in 3rd. Clyde564 took 4th and Cameron9037 5th, and Firedragon-game2 and Jamesmonkey11 completed the top 7."
+  },
+  {
+   "date": "13 Dec 2026",
    "title": "Azerbaijan GP Result: JrNeymar2009 Wins",
    "text": "JrNeymar2009 (Haas) won the Azerbaijan Grand Prix from P3 on the grid. Jake Gifford (McLaren) was second and Ultimate_SpKd (Oracle Red Bull Racing) third. FerrariAsian and Mr McChick3n completed the top five."
   },
@@ -1264,11 +1269,6 @@
    "date": "2 Dec 2026",
    "title": "Tier 1 Season 2 Official Lineup",
    "text": "The official Tier 1 Season 2 lineup is out. McLaren: Franco221 and Kokotik66. Ferrari: Asian and Silky. Red Bull: Divabomb and Jake. Alpine: AJM and Daniel. Haas: Dash and Ketchupkid. Williams: Bayley and Hugh. Audi: Major and D4luckii. Mercedes, Aston Martin, Racing Bulls and Cadillac seats are still TBC."
-  },
-  {
-   "date": "2 Dec 2026",
-   "title": "Tier 2 Season 2 Official Lineup",
-   "text": "McLaren: PRS_McLaren_220 and Fozzy. Ferrari: Jimbo and Charlie. Red Bull: Finn and Ultimate_SPKD. Mercedes: Mojo and Ryan. Aston Martin: Dobbie and Riley. Alpine: Shannon and Clyde. Haas: TBC and KetchupKid. Racing Bulls: TBC and TBC. Williams: James and Kunal. Audi: Jakub and Smoggy. Cadillac: Amelie and Lions."
   }
  ],
  "updated": "2026-12-13"

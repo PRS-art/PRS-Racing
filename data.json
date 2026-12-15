@@ -1222,6 +1222,11 @@
  "news": [
   {
    "date": "15 Dec 2026",
+   "title": "KetchupKid leaves Haas for Season 2",
+   "text": "Haas has announced that KetchupKid will leave the team ahead of Season 2."
+  },
+  {
+   "date": "15 Dec 2026",
    "title": "DMANFOOT joins Haas for Season 2",
    "text": "Haas has announced that DMANFOOT is joining the team for Season 2 of PRS."
   },
@@ -1274,11 +1279,6 @@
    "date": "5 Dec 2026",
    "title": "Clipz joins Aston Martin for Season 2",
    "text": "Clipz (#10, previously Audi TP) will race for Aston Martin F1 Team in Season 2, as announced by Dobbieboy123."
-  },
-  {
-   "date": "4 Dec 2026",
-   "title": "Roll of Honour: Season 1 World Drivers&#x27; Champions",
-   "text": "The Roll of Honour has been updated for Season 1. The image lists Silky Sizeland for Season 1 and Daniel for Tier 2."
   }
  ],
  "updated": "2026-12-15"

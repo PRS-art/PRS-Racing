@@ -1222,6 +1222,11 @@
  "news": [
   {
    "date": "16 Dec 2026",
+   "title": "Miles joins Haas for Season 2",
+   "text": "Haas Team Principal Daniel has announced that SSL Miles will join Haas for Season 2 in Tier 1."
+  },
+  {
+   "date": "16 Dec 2026",
    "title": "SSL Miles joins Haas for Season 2",
    "text": "Haas has announced the signing of SSL Miles for Season 2 in Tier 1."
   },
@@ -1274,11 +1279,6 @@
    "date": "13 Dec 2026",
    "title": "AJM wins pre-season Silverstone",
    "text": "AJM took the win in the pre-season race at Silverstone, according to a winner graphic posted in the Tier 2 chat."
-  },
-  {
-   "date": "11 Dec 2026",
-   "title": "Limlim joins Cadillac for Season 2",
-   "text": "Cadillac team principal Miles has announced that Limlim (#16) is joining Cadillac in Tier 1 for Season 2."
   }
  ],
  "updated": "2026-12-16"

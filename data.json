@@ -1222,6 +1222,11 @@
  "news": [
   {
    "date": "17 Dec 2026",
+   "title": "Transfer window open until Round 1",
+   "text": "Transfers can happen until round 1."
+  },
+  {
+   "date": "17 Dec 2026",
    "title": "McFlurry joins Alpine T1 for Season 2",
    "text": "McFlurry (#46), previously at VCARB, has signed with Alpine in Tier 1 for Season 2."
   },
@@ -1274,11 +1279,6 @@
    "date": "15 Dec 2026",
    "title": "Charlie retires from Ferrari",
    "text": "Charlie (#25) has retired for now and leaves Ferrari in Tier 2 with immediate effect, as announced by Ferrari team principal Jimbo."
-  },
-  {
-   "date": "14 Dec 2026",
-   "title": "Preseason Silverstone Results",
-   "text": "D4LUCKII won the preseason race at Silverstone, ahead of AJM in 2nd and ASIAN in 3rd. Hugh, Ultimate_SPKD, MrMickChicken, Rebel, Isack Hadjar, Jimbo and Nipa completed the top 10."
   }
  ],
  "updated": "2026-12-17"

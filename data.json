@@ -1222,6 +1222,11 @@
  "news": [
   {
    "date": "17 Dec 2026",
+   "title": "Best Overtake: Jakub (Tier 2, Pre-Season)",
+   "text": "Jakub of Audi has won Best Overtake in Tier 2 for the pre-season round at Silverstone."
+  },
+  {
+   "date": "17 Dec 2026",
    "title": "Transfer window open until Round 1",
    "text": "Transfers can happen until round 1."
   },
@@ -1274,11 +1279,6 @@
    "date": "15 Dec 2026",
    "title": "DMANFOOT joins Haas for Season 2",
    "text": "Haas has announced that DMANFOOT is joining the team for Season 2 of PRS."
-  },
-  {
-   "date": "15 Dec 2026",
-   "title": "Charlie retires from Ferrari",
-   "text": "Charlie (#25) has retired for now and leaves Ferrari in Tier 2 with immediate effect, as announced by Ferrari team principal Jimbo."
   }
  ],
  "updated": "2026-12-17"
